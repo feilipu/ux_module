@@ -65,7 +65,7 @@ This supports the use of [standard RC2014 ROMs](https://github.com/RC2014Z80/RC2
 
 ### CP/M-IDE
 
-The [CP/M-IDE for ACIA](https://github.com/RC2014Z80/RC2014/tree/master/ROMs/CPM-IDE) can be used where an [IDE Interface Module](https://www.tindie.com/products/semachthemonkey/rc2014-ide-hard-drive-module/) is available.
+The [CP/M-IDE for ACIA](https://github.com/feilipu/CPM-IDE) can be used where an [IDE Interface Module](https://www.tindie.com/products/semachthemonkey/rc2014-ide-hard-drive-module/) is available.
 
 ### RomWBW
 
